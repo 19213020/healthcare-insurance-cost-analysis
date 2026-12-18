@@ -1,6 +1,7 @@
-# healthcare-insurance-cost-analysis
+# HEALTHCARE INSURANCE COST ANALYSIS
+
 Level 4 Data Analytics with AI - Healthcare Insurance Cost Analysis Project
-HEALTHCARE INSURANCE COST ANALYSIS
+
 Project Overview:
 This project was completed as a part of my Level 4 Diploma in Data Analytics with AI. The main aim is to analyse how the recorded healthcare insurance charges vary according to personal characteristics and geographical regions. I have used Python, Numpy and Streamlit to prepare, analyse and present data.
 
