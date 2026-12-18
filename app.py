@@ -128,3 +128,26 @@ st.write(
     "smoking status and region. The results show associations "
     "and should not be interpreted as proof of cause and effect."
 )
+
+st.subheader("Management Summary")
+
+st.write(
+    "The following summary describes the full cleaned dataset "
+    "before any dashboard filters are applied."
+)
+
+st.markdown("""
+The analysis shows that recorded healthcare insurance charges vary between different groups of individuals. One of the clearest differences is between smokers and non-smokers.
+
+The average recorded charge for smokers was **$32,050.23**, compared with **$8,440.66** for non-smokers. This means that the average charge for smokers was approximately **3.8 times higher**. The box plot also shows a clear difference in the distribution of charges between these two groups.
+
+Regional differences were also identified. The Southeast had the highest average recorded charge at **$14,735.41**, while the Southwest had the lowest at **$12,346.94**. This shows that average recorded charges vary across the four regions.
+
+The overall distribution of charges was positively skewed. Most recorded charges were towards the lower end, with a smaller number of much higher charges. The median is therefore also useful when understanding typical charges, rather than relying only on the average.
+
+### What This Means for Management
+
+These findings could help the planning team understand how recorded charges differ across customer groups and regions. The results may help identify areas for further investigation and support future planning.
+
+However, these findings show associations, not proof of cause and effect. The dataset does not provide all the information that might influence healthcare costs, and the analysis should not be used on its own to make decisions about individual customers.
+""")
